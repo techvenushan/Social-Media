@@ -29,8 +29,7 @@
 ## 🚀 Getting Started
 
 ### Prerequisites
-* **Android Studio:** Ladybug or newer recommended
-* **JDK:** Java 17 or higher
+* **Android 8.0:** newer recommended
 * **Minimum SDK:** Android [e.g., 8.0 (API level 26)]+
 
 ### Installation & Setup
