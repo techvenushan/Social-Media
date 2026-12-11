@@ -1,0 +1,6 @@
+{
+  "name": "StreamHub",
+  "description": "Unified social video hub for Facebook, TikTok, YouTube, and Instagram with smart caching, low-data mode, and secure account management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
